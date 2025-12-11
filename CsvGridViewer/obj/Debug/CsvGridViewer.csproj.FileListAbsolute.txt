@@ -1,0 +1,9 @@
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\obj\Debug\CsvGridViewer.csproj.AssemblyReference.cache
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\obj\Debug\CsvGridViewer.Properties.Resources.resources
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\obj\Debug\CsvGridViewer.csproj.GenerateResource.cache
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\obj\Debug\CsvGridViewer.csproj.CoreCompileInputs.cache
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\bin\Debug\CsvGridViewer.exe.config
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\bin\Debug\CsvGridViewer.exe
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\bin\Debug\CsvGridViewer.pdb
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\obj\Debug\CsvGridViewer.exe
+C:\Users\akank\source\repos\CsvGridViewer\CsvGridViewer\obj\Debug\CsvGridViewer.pdb
